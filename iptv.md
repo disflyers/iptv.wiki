@@ -2,7 +2,7 @@
 #EXTM3U
 
 #EXTINF:-1,ES: LA1 HD
-http://hd.buyiptv-server.tv:8010/live/xruGNE0Ymk/cdrrwGQTDj/751.ts
+[la1](http://hd.buyiptv-server.tv:8010/live/xruGNE0Ymk/cdrrwGQTDj/751.ts)
 #EXTINF:-1,ES: LA2
 http://hd.buyiptv-server.tv:8010/live/xruGNE0Ymk/cdrrwGQTDj/752.ts
 #EXTINF:-1,ES: MOVISTAR F1 FHD
